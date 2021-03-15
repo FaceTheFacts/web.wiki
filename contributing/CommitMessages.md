@@ -1,6 +1,8 @@
-Writing good commit messages is a skill. If you're new to this, you are encouraged to read this excellent article on the matter. If you're just looking for an example, here you go:
+# Commit Messages
 
-```
+Writing good commit messages is a skill. If you're new to this, you are encouraged to read this [excellent article](https://chris.beams.io/posts/git-commit/) on the matter. If you're just looking for an example, here you go:
+
+```txt
 Summarize changes in around 50 characters or less
 
 More detailed explanatory text, if necessary. Wrap it to about 72
